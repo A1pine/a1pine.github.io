@@ -7,6 +7,9 @@ on:
 
 permissions:
   contents: write
+  # Needed to start the Pages build: a commit pushed with GITHUB_TOKEN does not
+  # trigger `on: push` workflows, so deployment must be dispatched explicitly.
+  actions: write
 
 concurrency:
   group: publications
@@ -41,6 +44,8 @@ jobs:
         run: node scripts/fetch-publications.mjs "$SCHOLAR_ID"
 
       - name: Commit updated publications
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -50,4 +55,8 @@ jobs:
           else
             git commit -m "chore: sync publications from Google Scholar"
             git push
+            # GITHUB_TOKEN pushes are exempt from triggering other workflows, so
+            # the data commit above would otherwise never reach the live site.
+            # `workflow_dispatch` is allowed on the token path, so start Pages.
+            gh workflow run pages.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME"
           fi
