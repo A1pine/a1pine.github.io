@@ -1,7 +1,7 @@
 {
   "total_value": "3",
-  "citations_value": "1",
-  "last_updated": "2026-12-11",
+  "citations_value": "2",
+  "last_updated": "2026-12-12",
   "stats": [
     {
       "year": 2026,
@@ -37,7 +37,7 @@
       "pdf_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gPmLhlAAAAAJ&citation_for_view=gPmLhlAAAAAJ:d1gkVwhDpl0C",
       "code_url": "",
       "code_available": false,
-      "citations": 1
+      "citations": 2
     },
     {
       "id": "qart-a-quantum-classical-hybrid-architecture-for-long-horizon-re-2",
