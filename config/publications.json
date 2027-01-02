@@ -1,11 +1,11 @@
 {
-  "total_value": "3",
-  "citations_value": "3",
-  "last_updated": "2027-01-01",
+  "total_value": "4",
+  "citations_value": "4",
+  "last_updated": "2027-01-02",
   "stats": [
     {
       "year": 2026,
-      "count": 2
+      "count": 3
     },
     {
       "year": 2025,
@@ -37,10 +37,33 @@
       "pdf_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gPmLhlAAAAAJ&citation_for_view=gPmLhlAAAAAJ:d1gkVwhDpl0C",
       "code_url": "",
       "code_available": false,
-      "citations": 3
+      "citations": 4
     },
     {
-      "id": "qart-a-quantum-classical-hybrid-architecture-for-long-horizon-re-2",
+      "id": "disastersage-evidence-to-action-learning-for-disaster-response-f-2",
+      "source_id": "gPmLhlAAAAAJ:qjMakFHDy7sC",
+      "title": "DisasterSAGE: Evidence-to-Action Learning for Disaster Response from Remote Sensing",
+      "venue": "arXiv preprint arXiv:2612.10599",
+      "publication_type": "preprint",
+      "year": 2026,
+      "authors": [
+        "Y. Yan",
+        "X. Tan",
+        "J. Yao",
+        "B. Yang",
+        "Q. Li"
+      ],
+      "description": "",
+      "tags": [],
+      "image_url": "",
+      "image_alt": "",
+      "pdf_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=gPmLhlAAAAAJ&citation_for_view=gPmLhlAAAAAJ:qjMakFHDy7sC",
+      "code_url": "",
+      "code_available": false,
+      "citations": 0
+    },
+    {
+      "id": "qart-a-quantum-classical-hybrid-architecture-for-long-horizon-re-3",
       "source_id": "gPmLhlAAAAAJ:2osOgNQ5qMEC",
       "title": "QART: A Quantum-Classical Hybrid Architecture for Long-Horizon Reasoning--Exploring a Conditional Path toward Quantum Scaling",
       "venue": "arXiv preprint arXiv:2609.16887",
@@ -68,7 +91,7 @@
       "citations": 0
     },
     {
-      "id": "an-rl-snn-based-approach-for-reserve-forecasting-and-unit-commit-3",
+      "id": "an-rl-snn-based-approach-for-reserve-forecasting-and-unit-commit-4",
       "source_id": "gPmLhlAAAAAJ:9yKSN-GCB0IC",
       "title": "An Rl-Snn Based Approach for Reserve Forecasting and Unit Commitment Optimization",
       "venue": "2025 International Conference on Power System and Renewable Energy (PSRE), 1-6",
